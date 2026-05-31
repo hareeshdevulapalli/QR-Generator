@@ -1,0 +1,12 @@
+# Manifest — Biox Systems QR Code Generator (Assignment 2)
+# Secure Software Development | University of the Cumberlands
+#
+# Install all dependencies:
+#   pip install -r requirements.txt
+#
+# Packages:
+#   qrcode[pil] — builds the QR matrix and exports PNG images
+#   Pillow      — image backend required by qrcode for PNG output
+
+qrcode[pil]==8.2
+Pillow==11.3.0
